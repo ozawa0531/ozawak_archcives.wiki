@@ -13,10 +13,10 @@ GitHub Codespacesは、GitHubが提供するクラウドベースの統合開発
 ### VSCodeから
 * [GitHub Codespaces](https://marketplace.visualstudio.com/items?itemName=GitHub.codespaces)拡張機能を導入済
 
+1. <kbd>F1</kbd>キーを押す。コマンドパレットが出る。
+2. コマンドパレットから`Create New Codespaces`を選ぶ。<img alt="image" src="https://github.com/user-attachments/assets/9a965c58-a775-476d-9916-6c9a6a3079ba" />
+
 [👆の作業を録画](https://youtu.be/Vsy3OwLF8qM)
-
-
-## 既存のCodespacesをひらく
 
 
 
